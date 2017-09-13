@@ -1,4 +1,4 @@
-#周玉婷的學習筆記
+# 周玉婷的學習筆記
 --------------
 * 什麼是electron.js
     * 基於JavaScript和Node.js很像的系統
@@ -7,7 +7,7 @@
     * fork功能
     * markdown撰寫
 
-##參考
+## 參考
 ------------
 * 1.[原始專案程式區](https://github.com/or83664/wp106a)
 * 2.[我的WIKI](https://github.com/or83664/wp106a/wiki)
